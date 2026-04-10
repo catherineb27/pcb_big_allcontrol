@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "6b8d11f8-f031-4009-bfe4-e560aa6c2757")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 20.32 21.59)
+		(size 90.17 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "359c2e0c-a48e-459b-b20f-2815672da96b")
+		(property "Sheetname" "pcb_all_control_sheet2"
+			(at 20.32 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet2.kicad_sch"
+			(at 20.32 81.8646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 102.87)
+		(size 82.55 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4d76af00-fab8-49b4-b7b0-d12bb9e321e2")
+		(property "Sheetname" "pcb_all_control_sheet4"
+			(at 29.21 102.1584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet4.kicad_sch"
+			(at 29.21 160.6046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 19.05)
+		(size 87.63 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7778327e-7cb4-47db-84e8-061519ba62f5")
+		(property "Sheetname" "pcb_all_control_sheet3"
+			(at 139.7 18.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet3.kicad_sch"
+			(at 139.7 80.5946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

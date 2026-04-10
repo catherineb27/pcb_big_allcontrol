@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "6b8d11f8-f031-4009-bfe4-e560aa6c2757")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 110.744 85.979)
+		(size 70.612 49.911)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1083175d-f884-4206-b7ea-51497ed810c8")
+		(property "Sheetname" "pcb_all_control_sheet5"
+			(at 110.744 85.2674 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet5.kicad_sch"
+			(at 110.744 136.4746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 21.59)
+		(size 69.596 44.958)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "359c2e0c-a48e-459b-b20f-2815672da96b")
+		(property "Sheetname" "pcb_all_control_sheet2"
+			(at 20.32 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet2.kicad_sch"
+			(at 20.32 67.1326 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.098 86.106)
+		(size 69.342 49.784)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4d76af00-fab8-49b4-b7b0-d12bb9e321e2")
+		(property "Sheetname" "pcb_all_control_sheet4"
+			(at 22.098 85.3944 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet4.kicad_sch"
+			(at 22.098 136.4746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.664 22.352)
+		(size 72.898 45.466)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7778327e-7cb4-47db-84e8-061519ba62f5")
+		(property "Sheetname" "pcb_all_control_sheet3"
+			(at 105.664 21.6404 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet3.kicad_sch"
+			(at 105.664 68.4026 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 195.834 86.868)
+		(size 75.438 47.752)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "96430ab3-71a4-4fd7-848f-4404900401f6")
+		(property "Sheetname" "pcb_all_control_sheet6"
+			(at 195.834 86.1564 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcb_all_control_sheet6.kicad_sch"
+			(at 195.834 135.2046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_all_control"
+				(path "/6b8d11f8-f031-4009-bfe4-e560aa6c2757"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
